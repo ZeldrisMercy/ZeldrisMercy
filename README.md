@@ -60,8 +60,10 @@ Aqui estão alguns dos projetos e laboratórios que desenvolvi, unindo o mundo d
 ### 📈 Atividade no Campo de Batalha
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZeldrisMercy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeldrisMercy&layout=compact&langs_count=7&theme=tokyonight"/>
 </div>
+
 ---
 
 ### 📡 Connection Established
