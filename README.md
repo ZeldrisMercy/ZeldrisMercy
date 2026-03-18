@@ -21,7 +21,7 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 | **🛡️ Cybersecurity** | `Level 85/100` | ![Progress](https://geps.dev/progress/85?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
 | **🌐 Networking** | `Level 70/100` | ![Progress](https://geps.dev/progress/70?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
 | **🐍 Automation (Python)** | `Level 75/100` | ![Progress](https://geps.dev/progress/75?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
-| **☕ Development (Java)** | `Level 60/100` | ![Progress](https://geps.dev/progress/60?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **☕ Development (Java)** | `Level 75/100` | ![Progress](https://geps.dev/progress/60?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
 
 ---
 
