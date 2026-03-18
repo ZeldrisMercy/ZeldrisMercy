@@ -71,7 +71,7 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
 </div>
 
 <p align="center">
