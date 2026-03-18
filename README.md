@@ -1,75 +1,78 @@
-# 👾 Player Select: Ícaro de Souza
-
-> **"Engenharia de software na base, defesa cibernética na tática."**
-
-Bem-vindo ao meu inventário! Sou estudante de Sistemas de Informação na Uniube (7º Período) e estou direcionando minha carreira para a área de **Cibersegurança (Blue Team / SOC) e Infraestrutura de Redes**. 
-
-Acredito que para defender um sistema de forma eficaz, você precisa entender como ele é construído. Por isso, não abro mão da minha base em Engenharia de Software. Utilizo meu conhecimento em **Java, Python, Banco de Dados e Tecnologias Web** não para ser um desenvolvedor generalista, mas para ter uma visão profunda sobre arquitetura de aplicações, automação de processos e identificação de vulnerabilidades (Mentalidade DevSecOps e AppSec).
-
----
-
-### 📊 Character Stats & Current Quests
-
-| Atributo | Nível/Classe | Descrição Tática |
-| :--- | :---: | :--- |
-| **Main Role** | 🛡️ **Blue Team / SOC** | Foco em Monitoramento, Resposta a Incidentes e Defesa de Perímetro. |
-| **Specialty** | 🌐 **Network Security** | Visibilidade de Rede (CCNA) e Operações de Segurança (CyberOps). |
-| **Origin** | 🎓 **Uniube** | Sistemas de Informação (Graduação em andamento). |
-| **Language** | 🇺🇸 **English C2** | Fluência completa para documentação e comunicação global. |
-
-#### 🗺️ Missões Ativas & Próximos Bosses
-- [x] **Tutorial Concluído:** Hackers do Bem (Nivelamento/Básico - 144h).
-- [x] **Skill Unlock:** Cisco CCNA 1 (Nota Final: 9.7/10).
-- [ ] **Raid em Andamento:** Cisco CyberOps Associate *(Foco: SOC & Incident Response)*.
-- [ ] **Side Quest:** Hackers do Bem *(Fase Fundamental)*.
-- [ ] **Boss Fight:** Certificação (ISC)² Certified in Cybersecurity (CC) - *Agendado para 11 de Abril de 2026 em Belo Horizonte*.
-
----
-
-### 🎒 Inventory & Skill Tree (Tech Stack)
-
-#### 🛡️ 1. Segurança & Redes (O Core)
-*Visibilidade de infraestrutura e monitoramento de ameaças.*
-* **Networking:** Cisco CCNA (Routing & Switching), Protocolos TCP/IP, IPv4/IPv6.
-* **CyberOps:** Monitoramento SOC, Análise de Logs, SIEM, Wireshark (PCAP).
-* **OS & Ops:** Administração Linux, Kali/Ubuntu, Permissões, Bash Scripting e Hardening.
-
-#### ⚙️ 2. Automação & Dados (O Tático)
-*Manipulação de dados para inteligência e resposta.*
-* **Scripting:** Python (Automação de segurança, manipulação de sockets e Tooling).
-* **Databases:** SQL e PL/SQL (Consultas complexas para análise profunda de logs e *Threat Hunting*).
-
-#### 🏗️ 3. Engenharia & Web (A Base)
-*A lógica de programação que sustenta a compreensão de sistemas.*
-* **Backend:** Java (POO avançada e estruturas de dados complexas).
-* **Web:** JavaScript, HTML, CSS (Compreensão de client-side para mitigação de vulnerabilidades).
-* **Mindset:** AppSec e DevSecOps.
-
----
-
-### 📂 Na Forja (Recent Deployments)
-
-Aqui estão alguns dos projetos e laboratórios que desenvolvi, unindo o mundo do desenvolvimento com os estudos em segurança:
-
-* 🛡️ **[Repositório: Cisco CyberOps & Hackers do Bem]** - Documentação estruturada, anotações de estudo e resoluções de laboratórios práticos focados em SOC e Forense.
-* ⚙️ **[Sistema de Gestão e Cálculo de Horas]** - Software desenvolvido para automação e gestão de horas trabalhadas de uma empresa privada, demonstrando domínio em lógica de programação e arquitetura de sistemas.
-* 🌐 **[Empresa de Locações e Remoções]** - Desenvolvimento web completo do site corporativo, aplicando conceitos de front-end (HTML/CSS/JS) na prática.
-
----
-
-### 📈 Atividade no Campo de Batalha
+# ⚡ System.initialize("Icaro Souza Mariano")
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeldrisMercy&layout=compact&langs_count=7&theme=tokyonight"/>
+  <img src="https://capsule-render.vercel.app/render?type=wave&color=00ffcc&height=200&section=header&text=Cyber%20Defender&fontSize=80&animation=fadeIn&fontColor=0d1117" />
 </div>
+
+> "The quieter you become, the more you are able to hear."
+> — **The Cybersecurity Mindset**
 
 ---
 
-### 📡 Connection Established
-Recrutadores e profissionais da área, interceptem meu sinal em:
+### 🟢 [Online] Status: Security Researcher & Automation Dev
+Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blue Team Operations**. No meu laboratório digital, eu transformo café em scripts de automação e tráfego de rede em inteligência de ameaças.
 
-<a href="https://www.linkedin.com/in/icaro-s-m">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect_w/_Me-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-</a>
+---
 
+## 🎮 Player Stats (Current Level: 21)
+
+| Attribute | Level | Proficiency |
+| :--- | :--- | :--- |
+| **🛡️ Cybersecurity** | `Level 85/100` | ![Progress](https://geps.dev/progress/85?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **🌐 Networking** | `Level 70/100` | ![Progress](https://geps.dev/progress/70?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **🐍 Automation (Python)** | `Level 75/100` | ![Progress](https://geps.dev/progress/75?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **☕ Development (Java)** | `Level 60/100` | ![Progress](https://geps.dev/progress/60?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+
+---
+
+## 🛠️ Main Weapons (Tech Stack)
+
+### 🛡️ Blue Team & SOC Lab
+![Security Onion](https://img.shields.io/badge/Security_Onion-000000?style=for-the-badge&logo=securityonion&logoColor=white)
+![Wazuh](https://img.shields.io/badge/Wazuh-000000?style=for-the-badge&logo=wazuh&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-EF3B24?style=for-the-badge&logo=suricata&logoColor=white)
+
+### 💻 Automation & Code
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## 📂 Quest Log (Featured Projects)
+
+### 🛡️ [SOC Automation Toolkit](https://github.com/seu-usuario/soc-automation)
+*Scripts em Python para acelerar a triagem de alertas e investigação de incidentes.*
+
+### 🔍 [Log Analysis Engine](https://github.com/seu-usuario/log-engine)
+*Motor de detecção de anomalias baseado em assinaturas para logs de rede.*
+
+### 🏗️ [Virtual SOC Lab](https://github.com/seu-usuario/soc-lab)
+*Documentação da minha infraestrutura de laboratório com monitoramento IDS/IPS.*
+
+---
+
+## 🏆 Achievements & Certs
+* **[ISC2]** Candidate - Certified in Cybersecurity (CC) - *Exam: April 2026*
+* **[Cisco]** CyberOps Associate - *In Progress*
+* **[Hackers do Bem]** Formação em Cibersegurança
+
+---
+
+## 📡 Terminal Connection
+<p align="left">
+<a href="https://linkedin.com/in/icaro-s-m" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ícaro Souza" height="30" width="40" /></a>
+<a href="mailto:icaro157321@gmail.com" target="blank"><img align="center" src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Email" height="30" width="30" /></a>
+</p>
+
+---
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
+</div>
+
+<p align="center">
+  <i>Mission: Build tools that make defenders faster than attackers.</i>
+</p>
