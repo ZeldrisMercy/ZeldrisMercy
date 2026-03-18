@@ -56,8 +56,9 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 
 ## 🏆 Achievements & Certs
 * **[ISC2]** Candidate - Certified in Cybersecurity (CC) - *Exam: April 2026*
-* **[Cisco]** CyberOps Associate - *In Progress*
-* **[Hackers do Bem]** Formação em Cibersegurança
+* **[Cisco]** CCNA1 - *Concluído*
+* **[Cisco]** CyberOps Associate - *Concluído*
+* **[RNP/SENAI - Hackers do Bem]** Formação em Cibersegurança - *Fundamental em Andamento*
 
 ---
 
