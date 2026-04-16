@@ -1,4 +1,4 @@
-# ⚡ System.initialize("Icaro Souza Mariano")
+# ⚡ System.initialize("Ícaro Souza Mariano")
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/render?type=wave&color=00ffcc&height=200&section=header&text=Cyber%20Defender&fontSize=80&animation=fadeIn&fontColor=0d1117" />
@@ -9,8 +9,8 @@
 
 ---
 
-### 🟢 [Online] Status: Security Researcher & Automation Dev
-Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blue Team Operations**. No meu laboratório digital, eu transformo café em scripts de automação e tráfego de rede em inteligência de ameaças.
+### 🟢 [Online] Status: Security Researcher & SOC Analyst
+Atualmente no 7º período de Sistemas de Informação na Uniube. Operando a partir do servidor de Minas Gerais, foco o meu laboratório na análise de **Blue Team Operations**, transformando logs em inteligência de ameaças e me preparando para futuras operações em CSIRT.
 
 ---
 
@@ -19,9 +19,9 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 | Attribute | Level | Proficiency |
 | :--- | :--- | :--- |
 | **🛡️ Cybersecurity** | `Level 85/100` | ![Progress](https://geps.dev/progress/85?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
-| **🌐 Networking** | `Level 70/100` | ![Progress](https://geps.dev/progress/70?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
-| **🐍 Automation (Python)** | `Level 75/100` | ![Progress](https://geps.dev/progress/75?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
-| **☕ Development (Java)** | `Level 75/100` | ![Progress](https://geps.dev/progress/60?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **🌐 Networking** | `Level 75/100` | ![Progress](https://geps.dev/progress/75?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **🐍 Automation (Python)** | `Level 80/100` | ![Progress](https://geps.dev/progress/80?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
+| **☕ Development (Java)** | `Level 65/100` | ![Progress](https://geps.dev/progress/65?dangerColor=00ffcc&warningColor=00ffcc&successColor=00ffcc) |
 
 ---
 
@@ -33,32 +33,42 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Suricata](https://img.shields.io/badge/Suricata-EF3B24?style=for-the-badge&logo=suricata&logoColor=white)
 
-### 💻 Automation & Code
+### 💻 Code & Tools
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+### 🧪 Training Grounds (XP Farm)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212c42?style=for-the-badge&logo=tryhackme&logoColor=95d91e)
+![LetsDefend](https://img.shields.io/badge/LetsDefend-1F2937?style=for-the-badge&logo=shield&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Packet_Tracer-005EA2?style=for-the-badge&logo=cisco&logoColor=white)
+
 ---
 
 ## 📂 Quest Log (Featured Projects)
 
-### 🛡️ [SOC Automation Toolkit](https://github.com/seu-usuario/soc-automation)
-*Scripts em Python para acelerar a triagem de alertas e investigação de incidentes.*
+### 🛡️ [(ISC)² CC - Study Repository](https://github.com/SEU_USUARIO_AQUI/isc2-cc-repo)
+*O meu "Cheat Code" público para a certificação CC. Inclui diagramas Mermaid, tabelas de comparação e resumos táticos dos 5 domínios.*
 
-### 🔍 [Log Analysis Engine](https://github.com/seu-usuario/log-engine)
-*Motor de detecção de anomalias baseado em assinaturas para logs de rede.*
+### 🤖 [Python SOC Automations](https://github.com/SEU_USUARIO_AQUI/soc-automation)
+*Scripts de automação para Blue Team: verificador de integridade de arquivos (hashes) e scripts de resposta ativa para IPS.*
 
-### 🏗️ [Virtual SOC Lab](https://github.com/seu-usuario/soc-lab)
-*Documentação da minha infraestrutura de laboratório com monitoramento IDS/IPS.*
+### ⏱️ [Ponto AMAN](https://github.com/SEU_USUARIO_AQUI/ponto-aman)
+*Ferramenta de automação de registro de horas com lógica personalizada para jornadas de trabalho flexíveis, incluindo edição por dia.*
 
 ---
 
-## 🏆 Achievements & Certs
-* **[ISC2]** Candidate - Certified in Cybersecurity (CC) - *Exam: April 2026*
-* **[Cisco]** CCNA1 - *Concluído*
-* **[Cisco]** CyberOps Associate - *Concluído*
-* **[RNP/SENAI - Hackers do Bem]** Formação em Cibersegurança - *Fundamental em Andamento*
+## 🏆 Achievements Unlocked (Certifications)
+* 🏅 **(ISC)² Certified in Cybersecurity (CC)** - *Conquistado em 11 de Abril de 2026*
+* 🛡️ **Cisco CyberOps Associate** - *Badge Recebida*
+* 🌐 **Cisco CCNA 1: Introduction to Networks** - *Badge Recebida*
+* 🇧🇷 **Hackers do Bem (RNP/SENAI)** - *Nivelamento & Básico & Fundamental Finalizados, andentrando a especialização...*
+
+## ⏳ Active Quests (In Progress)
+* ☁️ **AWS Santander Tech Journey** - *Cloud Practitioner Path*
+* ☁️ **EsCOM Defesa de Redes & Linux Fundamentals** - *Defender Path*
+* 🌐 **Cisco CCNA 2 & 3** - *Objetivo: Dezembro 2026*
 
 ---
 
@@ -71,9 +81,9 @@ Atualmente cursando o 7º período de Sistemas de Informação e focado em **Blu
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
 </div>
 
 <p align="center">
-  <i>Mission: Build tools that make defenders faster than attackers.</i>
+  <i>Mission: Master SOC analysis and threat detection today, leveling up for CSIRT operations tomorrow.</i>
 </p>
