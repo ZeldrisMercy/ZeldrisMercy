@@ -48,15 +48,11 @@ Atualmente no 7º período de Sistemas de Informação na Uniube. Operando a par
 
 ## 📂 Quest Log (Featured Projects)
 
-### 🛡️ [(ISC)² CC - Study Repository](https://github.com/SEU_USUARIO_AQUI/isc2-cc-repo)
+### 🛡️ [(ISC)² CC - Blue Team Prep](https://github.com/ZeldrisMercy/ISC2-CC-BlueTeam-Prep)
 *O meu "Cheat Code" público para a certificação CC. Inclui diagramas Mermaid, tabelas de comparação e resumos táticos dos 5 domínios.*
 
-### 🤖 [Python SOC Automations](https://github.com/SEU_USUARIO_AQUI/soc-automation)
-*Scripts de automação para Blue Team: verificador de integridade de arquivos (hashes) e scripts de resposta ativa para IPS.*
-
-### ⏱️ [Ponto AMAN](https://github.com/SEU_USUARIO_AQUI/ponto-aman)
-*Ferramenta de automação de registro de horas com lógica personalizada para jornadas de trabalho flexíveis, incluindo edição por dia.*
-
+### 🔍 [Cisco CyberOps Journey](https://github.com/ZeldrisMercy/Cisco-CyberOps-Journey)
+*Documentação, laboratórios e anotações técnicas da minha trajetória e preparação para a certificação Cisco CyberOps Associate.*
 ---
 
 ## 🏆 Achievements Unlocked (Certifications)
