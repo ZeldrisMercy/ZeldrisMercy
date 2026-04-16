@@ -1,7 +1,7 @@
 # ⚡ System.initialize("Ícaro Souza Mariano")
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=wave&color=00ffcc&height=200&section=header&text=Cyber%20Defender&fontSize=80&animation=fadeIn&fontColor=0d1117" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=00ffcc&height=200&section=header&text=Cyber%20Defender&fontSize=80&animation=fadeIn&fontColor=0d1117" alt="Cyber Defender Banner" />
 </div>
 
 > "The quieter you become, the more you are able to hear."
