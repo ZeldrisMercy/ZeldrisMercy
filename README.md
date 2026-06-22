@@ -77,7 +77,7 @@ Atualmente no 7º período de Sistemas de Informação na Uniube. Operando a par
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
 </div>
 
 <p align="center">
