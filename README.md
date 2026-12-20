@@ -25,7 +25,7 @@ I am seeking an **Information Security Analyst** role, with a focus on SOC and B
 
 ## 🗺️ Main Quest
 
-<p align="center"><img src="assets/quest-path.svg" alt="Career path: Support N1/N2 now, Information Security Analyst next, CSIRT as the long-term goal" width="100%"></p>
+<p align="center"><img src="assets/career-path.svg" alt="Career path: Support N1/N2 now, Information Security Analyst next, CSIRT as the long-term goal" width="100%"></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

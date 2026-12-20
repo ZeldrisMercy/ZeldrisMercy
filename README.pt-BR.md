@@ -25,7 +25,7 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 
 ## 🗺️ Missão Principal
 
-<p align="center"><img src="assets/quest-path.pt-BR.svg" alt="Trilha de carreira: Suporte N1/N2 hoje, Analista de Segurança da Informação a seguir, CSIRT no longo prazo" width="100%"></p>
+<p align="center"><img src="assets/career-path.pt-BR.svg" alt="Trilha de carreira: Suporte N1/N2 hoje, Analista de Segurança da Informação a seguir, CSIRT no longo prazo" width="100%"></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
