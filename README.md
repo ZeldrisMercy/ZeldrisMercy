@@ -1,160 +1,145 @@
-<div align="center">
+<p align="center"><img src="assets/banner.svg" alt="Eye of Horus over pyramids at night. Ícaro Mariano. Blue Team, SOC, Information Security. Inter utrumque vola." width="100%"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:123b62,100:0b7285&amp;height=210&amp;section=header&amp;text=ZeldrisMercy&amp;fontSize=54&amp;fontColor=f0faff&amp;fontAlignY=36&amp;desc=Defense%20%7C%20Infrastructure%20%7C%20Automation&amp;descSize=17&amp;descAlignY=56" alt="ZeldrisMercy — Defense, Infrastructure and Automation" width="100%">
+<p align="center">
+<a href="https://www.linkedin.com/in/icaro-s-m/"><img src="assets/skills/linkedin.svg" alt="LinkedIn" height="34"></a>
+<img src="assets/skills/english.svg" alt="English C2, EF SET" height="34">
+</p>
 
-# Ícaro de Souza Mariano
-
-**IT Support Analyst · Blue Team & SOC · Infrastructure & Network Security**
-
-[![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-c8102e?style=for-the-badge)](https://github.com/ZeldrisMercy/CompTIA-SecurityPlus-BlueTeam-Prep)
-![Cisco CyberOps Associate](https://img.shields.io/badge/Cisco-CyberOps_Associate-049fd9?style=for-the-badge&logo=cisco&logoColor=white)
-![ISC2 CC](https://img.shields.io/badge/ISC2-Certified_in_Cybersecurity-00875a?style=for-the-badge)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077b5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/icaro-s-m/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-SOC_Labs-123b62?style=flat-square&logo=github&logoColor=white)](https://github.com/ZeldrisMercy/soc-analyst-portfolio)
-![English C2](https://img.shields.io/badge/English-C2_(EF_SET)-0b7285?style=flat-square)
-
-*Level up your skills. Secure the network.*
-
-</div>
-
----
+<p align="center"><b>Information Security · SOC &amp; Blue Team · IT Infrastructure</b><br><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
 ## 🎮 Character Profile
 
-Sou analista de suporte de TI com atuação em demandas de segundo nível, administração de infraestrutura, troubleshooting de redes, virtualização e segurança. Trabalho na interseção entre manter ambientes disponíveis e protegê-los, investigando anomalias, fortalecendo controles e automatizando processos operacionais.
+IT professional certified in **CompTIA Security+** and **ISC2 CC**. I investigate incidents across networks, identities, endpoints and servers in multi-client corporate environments, using logs, IDS/IPS alerts and firewall records. In the lab, I practice SIEM, alert triage and threat hunting with Wazuh, Snort and MITRE ATT&CK.
 
-Minha especialização é voltada a **Blue Team, operações de SOC e resposta a incidentes**, combinando experiência prática em infraestrutura com laboratórios, estudos e projetos próprios.
+I am seeking an **Information Security Analyst** role, with a focus on SOC and Blue Team. The long-term goal is **CSIRT**.
 
-> IT Support Analyst with hands-on experience in infrastructure, networking and defensive security. Building toward SOC and incident response through real-world troubleshooting, security labs and auditable automation. Based in Minas Gerais, Brazil.
-
-| Attribute | Character Sheet |
+| Attribute | Character sheet |
 | :--- | :--- |
-| 🛡️ **Class** | Cyber Defender / Infrastructure Operator |
-| ⚔️ **Specialization** | Blue Team · SOC · Incident Response |
-| 🎓 **Academy** | Information Systems — Uniube |
-| 🌐 **Region** | Minas Gerais, Brazil |
-| 🗣️ **Language** | Portuguese (native) · English (C2, EF SET) |
-| 🎯 **Main Quest** | Security Operations · Defense Engineering · CSIRT |
+| 🛡️ **Class** | Blue Team Defender |
+| ⚔️ **Current role** | Technical Support Analyst N1, handling N1/N2 demands |
+| 👁️ **Emblem** | Eye of Horus: sight, protection, vigilance |
+| 🪽 **Motto** | *Inter utrumque vola*: "Fly between the two" |
+| 🎓 **Academy** | B.Sc. Information Systems, Uniube (expected Jun 2027) |
+| 🗣️ **Languages** | Portuguese (native), English (C2, EF SET) |
+| 🌐 **Region** | Contagem, MG, Brazil. Remote or on-site |
+
+## 🗺️ Main Quest
+
+<p align="center"><img src="assets/quest-path.svg" alt="Career path: Support N1 now, Information Security Analyst next, CSIRT as the long-term goal" width="100%"></p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🌳 Skill Tree
 
-### 🛡️ Sentinel — Defensive Security
+### 👁️ Sight: detection and analysis
 
-![Wazuh](https://img.shields.io/badge/Wazuh-2563eb?style=flat-square)
-![Snort](https://img.shields.io/badge/Snort-e11d48?style=flat-square)
-![Suricata](https://img.shields.io/badge/Suricata-ef3b24?style=flat-square)
-![Security Onion](https://img.shields.io/badge/Security_Onion-374151?style=flat-square)
-![Bitdefender](https://img.shields.io/badge/Bitdefender-ed1c24?style=flat-square)
+<img src="assets/skills/bitdefender.svg" alt="Bitdefender GravityZone" height="34">
+<img src="assets/skills/ids.svg" alt="IDS/IPS" height="34">
+<img src="assets/skills/wazuh.svg" alt="Wazuh" height="34">
+<img src="assets/skills/snort.svg" alt="Snort" height="34">
+<img src="assets/skills/mitre.svg" alt="MITRE ATT&amp;CK" height="34">
+<img src="assets/skills/logs.svg" alt="Log analysis" height="34">
+<img src="assets/skills/triage.svg" alt="Alert triage" height="34">
+<img src="assets/skills/hunting.svg" alt="Threat hunting" height="34">
+<img src="assets/skills/wireshark.svg" alt="Wireshark" height="34">
 
-- **Field experience:** endpoint protection, event and log analysis, host hardening, incident investigation and containment, firewall controls and evidence collection.
-- **Lab practice:** SIEM, IDS/IPS, alert triage, detection and defensive network monitoring.
+**At work:** event investigation, IDS/IPS alerts and endpoint protection. **In the lab:** SIEM, correlation, triage and threat hunting.
 
-### 🌐 Netwalker — Networking
+### 🛡️ Protection: identity and networks
 
-![Cisco](https://img.shields.io/badge/Cisco-049fd9?style=flat-square&logo=cisco&logoColor=white)
-![UniFi](https://img.shields.io/badge/UniFi-0559c9?style=flat-square&logo=ubiquiti&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679a7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0b7285?style=flat-square)
-![OpenVPN](https://img.shields.io/badge/OpenVPN-ea7e20?style=flat-square&logo=openvpn&logoColor=white)
+<img src="assets/skills/entra.svg" alt="Microsoft Entra ID" height="34">
+<img src="assets/skills/ad.svg" alt="Active Directory" height="34">
+<img src="assets/skills/samba.svg" alt="Samba 4" height="34">
+<img src="assets/skills/gpo.svg" alt="GPO" height="34">
+<img src="assets/skills/rbac.svg" alt="RBAC" height="34">
+<img src="assets/skills/firewall.svg" alt="Firewall L3/L4" height="34">
+<img src="assets/skills/openvpn.svg" alt="OpenVPN" height="34">
+<img src="assets/skills/vlan.svg" alt="VLANs" height="34">
+<img src="assets/skills/unifi.svg" alt="UniFi" height="34">
+<img src="assets/skills/cisco.svg" alt="Cisco" height="34">
 
-TCP/IP · DNS · DHCP · ARP · VLANs · Routing · NAT · VPN · Traffic analysis · Network segmentation · Firewall troubleshooting
+Identity lifecycle, MFA, least privilege, segmentation, firewall rules, NAT, VPN, DNS and DHCP.
 
-### 🏰 Architect — Systems & Infrastructure
+### 🏛️ Foundation: systems and operations
 
-![Linux](https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-e95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-e57000?style=flat-square&logo=proxmox&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078d4?style=flat-square)
-![Active Directory](https://img.shields.io/badge/Active_Directory_%2F_Samba4-123b62?style=flat-square)
+<img src="assets/skills/linux.svg" alt="Linux" height="34">
+<img src="assets/skills/winserver.svg" alt="Windows Server" height="34">
+<img src="assets/skills/proxmox.svg" alt="Proxmox" height="34">
+<img src="assets/skills/vmware.svg" alt="VMware" height="34">
+<img src="assets/skills/m365.svg" alt="Microsoft 365" height="34">
+<img src="assets/skills/glpi.svg" alt="GLPI" height="34">
 
-Administration · Virtualization · Storage · Backup and recovery · DNS/AD · Identity and access management · Patch management
+Server troubleshooting, virtualization, backup routines, SLAs and technical documentation.
 
-### ⚙️ Artificer — Code & Automation
+### ⚙️ Craft: automation
 
-![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-293137?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391fe?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ed8b00?style=flat-square&logo=openjdk&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+<img src="assets/skills/python.svg" alt="Python" height="34">
+<img src="assets/skills/bash.svg" alt="Bash" height="34">
+<img src="assets/skills/powershell.svg" alt="PowerShell" height="34">
+<img src="assets/skills/sql.svg" alt="SQL" height="34">
+<img src="assets/skills/graph.svg" alt="Microsoft Graph" height="34">
+<img src="assets/skills/fastapi.svg" alt="FastAPI" height="34">
+<img src="assets/skills/actions.svg" alt="GitHub Actions" height="34">
 
-Operational scripting · REST APIs · Data pipelines · Testing · Human approval workflows · Auditability
+Operational scripts, REST API integrations, tests and workflows that require human approval.
 
----
+## ⚔️ Battle Experience
 
-## 🏆 Achievements Unlocked
-
-| Certification / Training | Status |
+| In the field | In the lab |
 | :--- | :--- |
-| **CompTIA Security+ (SY0-701)** | ![Unlocked](https://img.shields.io/badge/Unlocked-Dec_2026-238636?style=flat-square) |
-| **Cisco CyberOps Associate** | ![Unlocked](https://img.shields.io/badge/Unlocked-238636?style=flat-square) |
-| **ISC2 Certified in Cybersecurity (CC)** | ![Unlocked](https://img.shields.io/badge/Unlocked-Apr_2026-238636?style=flat-square) |
-| **Google Cybersecurity Professional Certificate** | ![Completed](https://img.shields.io/badge/Completed-Aug_2026-238636?style=flat-square) |
-| **Cisco CCNA: Introduction to Networks (ITN)** | ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) |
-| **Cisco CCNA: Switching, Routing and Wireless Essentials (SRWE)** | ![Completed](https://img.shields.io/badge/Course_Completed-238636?style=flat-square) |
-| **Hackers do Bem — Nivelamento, Básico e Fundamental** | ![Completed](https://img.shields.io/badge/Completed-238636?style=flat-square) |
-| **EF SET — English Proficiency C2** | ![Unlocked](https://img.shields.io/badge/Unlocked-C2-238636?style=flat-square) |
+| Suspected security incidents: logs, IDS/IPS alerts and firewall records | Wazuh and Snort monitoring |
+| Bitdefender GravityZone: agents, policies, blocks and exceptions | Log analysis and correlation |
+| Identities in AD, Samba 4 and Entra ID, with access revocation | Alert triage and false positives |
+| UniFi networks: segmentation, firewall, NAT and OpenVPN | Investigation mapped to MITRE ATT&CK |
+| Root cause analysis, runbooks and SLAs in GLPI | Threat hunting practice |
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-## 🗺️ Quest Log — Featured Projects
+## 📜 Featured Quests
 
-### ⚔️ Main Campaigns
-
-| Project | What it demonstrates |
+| Project | What it shows |
 | :--- | :--- |
-| 🛡️ **[Security+ Blue Team Notebook](https://github.com/ZeldrisMercy/CompTIA-SecurityPlus-BlueTeam-Prep)** | Full SY0-701 study notebook: 28 objectives, 376 practice questions, 36 PBQs, applied labs and original explanations. |
-| ⚙️ **[GLPI Workflow Assistant](https://github.com/ZeldrisMercy/glpi-workflow-assistant)** | Local-first workflow automation with Dry Run, explicit approval, evidence mapping, verified receipts and security controls. Public beta. |
-| 📡 **[Cyber Job Radar](https://github.com/ZeldrisMercy/cyber-job-radar)** | Python data pipeline for cybersecurity and infrastructure job-market research, scheduled scans, coverage metrics and historical reporting. [Live dashboard](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/README.md). |
-| 🔎 **[SOC Analyst Portfolio](https://github.com/ZeldrisMercy/soc-analyst-portfolio)** | Defensive security documentation, risk assessment, security audit exercises and SOC-oriented learning. |
-
-### 📚 Training Grounds
-
-- **[Cisco CyberOps Journey](https://github.com/ZeldrisMercy/Cisco-CyberOps-Journey)** — network and host-based analysis, security monitoring and technical study notes.
-- **[ISC2 CC Blue Team Prep](https://github.com/ZeldrisMercy/ISC2-CC-BlueTeam-Prep)** — structured English-language study guides and defensive security fundamentals.
-- **[ISC2 CC Essentials Hub](https://github.com/ZeldrisMercy/ISC2-CC-Essentials-Hub)** — complementary notes and certification study materials.
+| ⚙️ **[GLPI Workflow Assistant](https://github.com/ZeldrisMercy/glpi-workflow-assistant)** | ITSM automation in Python with Dry Run, human approval, evidence records and a `.deb` package. Public beta. |
+| 📡 **[Cyber Job Radar](https://github.com/ZeldrisMercy/cyber-job-radar)** | Scheduled data pipeline for the security job market, with tests and coverage metrics. [Dashboard](https://github.com/ZeldrisMercy/cyber-job-radar/blob/data/README.md) |
+| 🛡️ **[Security+ Blue Team Notebook](https://github.com/ZeldrisMercy/CompTIA-SecurityPlus-BlueTeam-Prep)** | 28 objectives, 376 practice questions and 36 performance-based questions. |
+| 🔎 **[SOC Analyst Portfolio](https://github.com/ZeldrisMercy/soc-analyst-portfolio)** | Security audit with risk matrix, scope and remediation plan. |
 
 <details>
-<summary><b>🧩 Side Quests — Software Engineering</b></summary>
+<summary><b>📚 Training grounds and side quests</b></summary>
 
-- [TaskFlow](https://github.com/ZeldrisMercy/taskflow) — PHP, MySQL, MVC, authentication and design patterns.
-- [Time Tracking System](https://github.com/ZeldrisMercy/Sistema-de-Registro-de-Ponto-) — Python desktop automation for hour calculations.
-- [REST API challenge](https://github.com/ZeldrisMercy/teste-jitterbit-api) — Node.js, Express, SQLite and data transformation.
+- [Cisco CyberOps Journey](https://github.com/ZeldrisMercy/Cisco-CyberOps-Journey): network and host analysis, study labs.
+- [ISC2 CC Blue Team Prep](https://github.com/ZeldrisMercy/ISC2-CC-BlueTeam-Prep) and [Essentials Hub](https://github.com/ZeldrisMercy/ISC2-CC-Essentials-Hub): certification study guides.
+- [Time Tracking System](https://github.com/ZeldrisMercy/Sistema-de-Registro-de-Ponto-): Python desktop app for calculating worked hours.
+- [TaskFlow](https://github.com/ZeldrisMercy/taskflow): PHP, MySQL and MVC.
+- [REST API challenge](https://github.com/ZeldrisMercy/teste-jitterbit-api): Node.js, Express and SQLite.
 
 </details>
 
+## 🏆 Achievements
+
+| Certifications | Status |
+| :--- | :--- |
+| **CompTIA Security+ (SY0-701)** | ✅ Passed, Dec 2026 |
+| **ISC2 Certified in Cybersecurity (CC)** | ✅ Certified, Apr 2026 |
+| **EF SET English C2** | ✅ Certified |
+
+| Training | Status |
+| :--- | :--- |
+| **Google Cybersecurity Professional Certificate** (181h) | ✅ Completed |
+| **Cisco CyberOps Associate** (70h) | ✅ Course completed |
+| **CCNA 1: Introduction to Networks** (70h) | ✅ Course completed |
+| **Hackers do Bem: Leveling, Basic and Fundamental** (240h) | ✅ Completed |
+| **Hackers do Bem: Blue Team Specialization** (80h) | ✅ Completed |
+| **SOC Analyst in the AI Era** (IBSEC), Essential and Fundamental | ✅ Completed |
+
 ## 🔥 Active Quests
 
-- **Detection & response:** expand defensive labs, investigate security events and document reproducible case studies.
-- **System hardening:** deepen Windows Server, Linux, network and identity security.
-- **Security automation:** develop safer, testable tools with useful audit trails and human-in-the-loop controls.
-- **Networking & Linux:** continue developing routing, switching, systems administration and practical troubleshooting skills.
+- **Detection:** expand the Wazuh and Snort lab and document reproducible cases.
+- **Networking:** CCNA 2, Switching, Routing and Wireless Essentials.
+- **Systems:** Linux Essentials.
 
-## 📊 Player Stats
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
-<div align="center">
+<p align="center"><b>Open to Information Security opportunities.</b><br><a href="https://www.linkedin.com/in/icaro-s-m/">Let's talk on LinkedIn</a></p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=ZeldrisMercy&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true" alt="GitHub activity statistics" width="47%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZeldrisMercy&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages in public repositories" width="38%">
-
-</div>
-
----
-
-<div align="center">
-
-### 📡 Terminal Connection
-
-**Open to connecting with professionals in Cybersecurity, SOC, Blue Team, Infrastructure and Networking.**
-
-[![LinkedIn](https://img.shields.io/badge/Ícaro_Mariano-LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/icaro-s-m/)
-[![GitHub](https://img.shields.io/badge/ZeldrisMercy-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ZeldrisMercy?tab=repositories)
-
-*The quieter you become, the more you are able to hear.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:123b62,100:0b7285&amp;height=100&amp;section=footer" alt="" width="100%">
-
-</div>
+<p align="center"><i>Inter utrumque vola.</i> Daedalus to Icarus: neither too low nor too high.<br><sub>Ovid, Metamorphoses VIII · @ZeldrisMercy</sub></p>
