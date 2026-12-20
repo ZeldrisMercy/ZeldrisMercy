@@ -16,7 +16,7 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 | Atributo | Ficha |
 | :--- | :--- |
 | 🛡️ **Classe** | Defensor Blue Team |
-| ⚔️ **Função atual** | Analista de Suporte Técnico N1, com demandas N1/N2 |
+| ⚔️ **Função atual** | Analista de Suporte Técnico N1/N2 |
 | 👁️ **Emblema** | Olho de Hórus: visão, proteção, vigilância |
 | 🪽 **Lema** | *Inter utrumque vola*: "Voa entre os dois extremos" |
 | 🎓 **Academia** | Sistemas de Informação, Uniube (previsão: jun/2027) |
@@ -25,7 +25,7 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 
 ## 🗺️ Missão Principal
 
-<p align="center"><img src="assets/quest-path.pt-BR.svg" alt="Trilha de carreira: Suporte N1 hoje, Analista de Segurança da Informação a seguir, CSIRT no longo prazo" width="100%"></p>
+<p align="center"><img src="assets/quest-path.pt-BR.svg" alt="Trilha de carreira: Suporte N1/N2 hoje, Analista de Segurança da Informação a seguir, CSIRT no longo prazo" width="100%"></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 

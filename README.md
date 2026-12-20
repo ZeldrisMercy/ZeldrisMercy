@@ -16,7 +16,7 @@ I am seeking an **Information Security Analyst** role, with a focus on SOC and B
 | Attribute | Character sheet |
 | :--- | :--- |
 | 🛡️ **Class** | Blue Team Defender |
-| ⚔️ **Current role** | Technical Support Analyst N1, handling N1/N2 demands |
+| ⚔️ **Current role** | Technical Support Analyst N1/N2 |
 | 👁️ **Emblem** | Eye of Horus: sight, protection, vigilance |
 | 🪽 **Motto** | *Inter utrumque vola*: "Fly between the two" |
 | 🎓 **Academy** | B.Sc. Information Systems, Uniube (expected Jun 2027) |
@@ -25,7 +25,7 @@ I am seeking an **Information Security Analyst** role, with a focus on SOC and B
 
 ## 🗺️ Main Quest
 
-<p align="center"><img src="assets/quest-path.svg" alt="Career path: Support N1 now, Information Security Analyst next, CSIRT as the long-term goal" width="100%"></p>
+<p align="center"><img src="assets/quest-path.svg" alt="Career path: Support N1/N2 now, Information Security Analyst next, CSIRT as the long-term goal" width="100%"></p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
