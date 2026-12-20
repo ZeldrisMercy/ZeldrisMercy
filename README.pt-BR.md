@@ -33,6 +33,7 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 
 ### 👁️ Visão: detecção e análise
 
+<p>
 <img src="assets/skills/bitdefender.svg" alt="Bitdefender GravityZone" height="34">
 <img src="assets/skills/ids.svg" alt="IDS/IPS" height="34">
 <img src="assets/skills/wazuh.svg" alt="Wazuh" height="34">
@@ -42,11 +43,13 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 <img src="assets/skills/triage-pt.svg" alt="Triagem de alertas" height="34">
 <img src="assets/skills/hunting.svg" alt="Threat hunting" height="34">
 <img src="assets/skills/wireshark.svg" alt="Wireshark" height="34">
+</p>
 
 **No trabalho:** investigação de eventos, alertas IDS/IPS e proteção de endpoints. **Em laboratório:** SIEM, correlação, triagem e threat hunting.
 
 ### 🛡️ Proteção: identidades e redes
 
+<p>
 <img src="assets/skills/entra.svg" alt="Microsoft Entra ID" height="34">
 <img src="assets/skills/ad.svg" alt="Active Directory" height="34">
 <img src="assets/skills/samba.svg" alt="Samba 4" height="34">
@@ -57,22 +60,26 @@ Busco uma posição de **Analista de Segurança da Informação**, com foco em S
 <img src="assets/skills/vlan.svg" alt="VLANs" height="34">
 <img src="assets/skills/unifi.svg" alt="UniFi" height="34">
 <img src="assets/skills/cisco.svg" alt="Cisco" height="34">
+</p>
 
 Ciclo de vida de identidades, MFA, menor privilégio, segmentação, regras de firewall, NAT, VPN, DNS e DHCP.
 
 ### 🏛️ Fundação: sistemas e operação
 
+<p>
 <img src="assets/skills/linux.svg" alt="Linux" height="34">
 <img src="assets/skills/winserver.svg" alt="Windows Server" height="34">
 <img src="assets/skills/proxmox.svg" alt="Proxmox" height="34">
 <img src="assets/skills/vmware.svg" alt="VMware" height="34">
 <img src="assets/skills/m365.svg" alt="Microsoft 365" height="34">
 <img src="assets/skills/glpi.svg" alt="GLPI" height="34">
+</p>
 
 Troubleshooting de servidores, virtualização, rotinas de backup, SLAs e documentação técnica.
 
 ### ⚙️ Forja: automação
 
+<p>
 <img src="assets/skills/python.svg" alt="Python" height="34">
 <img src="assets/skills/bash.svg" alt="Bash" height="34">
 <img src="assets/skills/powershell.svg" alt="PowerShell" height="34">
@@ -80,6 +87,7 @@ Troubleshooting de servidores, virtualização, rotinas de backup, SLAs e docume
 <img src="assets/skills/graph.svg" alt="Microsoft Graph" height="34">
 <img src="assets/skills/fastapi.svg" alt="FastAPI" height="34">
 <img src="assets/skills/actions.svg" alt="GitHub Actions" height="34">
+</p>
 
 Scripts operacionais, integrações via API REST, testes e fluxos com aprovação humana.
 
